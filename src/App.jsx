@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import Header from "./Header";
 import TaskForm from "./TaskForm";
 import Board from "./Board";
+import ProfileFinder from "./ProfileFinder";
 
 const KEY = "taskflow.tasks";
 const NEXT = { todo: "doing", doing: "done" };
@@ -33,6 +34,7 @@ function App() {
       <Header count={tasks.length} />
       <TaskForm onAdd={addTask} />
       <Board tasks={tasks} onMove={moveTask} onDelete={deleteTask} />
+      <ProfileFinder />
     </>
   );
 }
